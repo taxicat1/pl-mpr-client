@@ -304,12 +304,15 @@ static void BoxMonPreview_02034100(SysTask* param0, void* param1) {
 			break;
 		
 		case 2:
-			v0->unk_04++;
-			if (v0->unk_04 > 80) {
-				BoxMonPreview_02034228(v0);
-				v0->unk_04 = 0;
-				v0->unk_06 = 0;
-				v0->unk_00 = 3;
+			preview = BoxApp_GetPCMonPreview(v1->unk_10);
+			if (preview->isEgg == FALSE) {
+				v0->unk_04++;
+				if (v0->unk_04 > 80) {
+					BoxMonPreview_02034228(v0);
+					v0->unk_04 = 0;
+					v0->unk_06 = 0;
+					v0->unk_00 = 3;
+				}
 			}
 			break;
 		
